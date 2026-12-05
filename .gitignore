@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.bak
+.env
+.env.*
+yolo_env/
+venv/
+.venv/
+db.sqlite3
+*.log
+logs/
+data/
+phase1_results/
+*.pt
+*.zip
+.vscode/
+.idea/

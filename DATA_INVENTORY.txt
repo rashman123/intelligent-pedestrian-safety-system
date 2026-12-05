@@ -1,0 +1,6 @@
+Original controller logs (all sessions; not necessarily the report video interval):
+('logs/experiment_20261205_153511.csv', 175, {'STOP': 173, 'SLOW': 2})
+('logs/experiment_20261205_160437.csv', 102, {'STOP': 102})
+('logs/experiment_20261205_161101.csv', 509, {'STOP': 507, 'SLOW': 2})
+('logs/experiment_20261205_162329.csv', 11636, {'STOP': 9100, 'SLOW': 2199, 'NORMAL': 337})
+Raw thermal capture is separate for OneDrive.
